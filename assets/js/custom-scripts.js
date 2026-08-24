@@ -405,7 +405,7 @@ function toggleNews() {
     content.style.maxHeight = content.scrollHeight + 'px';
     content.classList.remove('expanded');
     requestAnimationFrame(function() { requestAnimationFrame(function() {
-      content.style.maxHeight = '300px';
+      content.style.maxHeight = 'var(--news-collapsed-height)';
     }); });
     if (btnText) btnText.textContent = 'Show More';
   } else {

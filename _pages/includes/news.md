@@ -1,6 +1,12 @@
 # <i class="fas fa-newspaper section-icon"></i> News
 
 {% capture news_items %}
+- <span class="news-latest-marker" aria-hidden="true"><i class="fas fa-fire"></i></span><span class="screen-reader-text">Latest release:</span> *2026.08:* We released [**AURORA-LM**](https://aurora-lm-project.github.io/), a continuous-latent diffusion language model.
+
+- <span class="news-latest-marker" aria-hidden="true"><i class="fas fa-fire"></i></span><span class="screen-reader-text">Latest release:</span> *2026.08:* We released [**VibeGame**](https://vibegame.tettet.org/), an AI-native prompt-to-game framework.
+
+- <span class="news-latest-marker" aria-hidden="true"><i class="fas fa-fire"></i></span><span class="screen-reader-text">Latest release:</span> *2026.07:* We released [**Miru**](https://mirulife.top/), an open-source AI companion with long-term memory.
+
 - *2026.06:* 🎉 **PosterCopilot** is accepted by **ECCV 2026**. Great thx to all co-authors. See you in Sweden.
 
 - *2026.04:* 🏆 Awarded the Outstanding Graduate by XJTU.
