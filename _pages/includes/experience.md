@@ -38,7 +38,7 @@
 <div class="app-cards app-cards--projects">
   <a class="app-card" href="https://mirulife.top/" data-github-repo="kiyotakali/Miru" data-fallback-stars="65" rel="noopener noreferrer">
     <span class="app-card__inner">
-      <img class="app-card__image" src="images/miru.png" alt="Miru open-source AI companion" width="1600" height="560" loading="lazy" decoding="async">
+      <video class="app-card__image app-card__video" poster="images/miru-demo.webp" width="640" height="360" muted loop playsinline preload="none" data-lazy-video data-src="assets/videos/miru-demo.mp4" data-playback-rate="1.25" aria-hidden="true"></video>
       <span class="app-card__name">Miru 見る</span>
       <span class="app-card__desc">Open-source AI companion with verifiable long-term memory, proactive companionship, and self-hosted multi-device synchronization.</span>
       <span class="app-card__meta" data-github-star-display role="img" aria-label="65 GitHub stars">
