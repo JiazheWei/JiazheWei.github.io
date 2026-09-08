@@ -1,6 +1,6 @@
 # <i class="fas fa-user section-icon"></i> About Me
 
-Hi! I am **Jiazhe Wei (魏佳哲)**, an <u>incoming master student</u> majoring in Artificial Intelligence at Nanjing University and doing research at [Pattern Recognition Lab](https://prlab-nju.com/nju/) @NJU, supervised by Prof. [Chenyang Si](https://scholar.google.com/citations?hl=en&user=XdahAuoAAAAJ) and Prof. [Tieniu Tan](https://scholar.google.com/citations?user=W-FGd_UAAAAJ&hl=en). I got my bachelor degree at Xi'an Jiaotong university.
+Hi! I am **Jiazhe Wei (魏佳哲)**, a <u>master's student</u> majoring in Artificial Intelligence at Nanjing University and doing research at [Pattern Recognition Lab](https://prlab-nju.com/nju/) @NJU, supervised by Prof. [Chenyang Si](https://scholar.google.com/citations?hl=en&user=XdahAuoAAAAJ) and Prof. [Tieniu Tan](https://scholar.google.com/citations?user=W-FGd_UAAAAJ&hl=en). I got my bachelor degree at Xi'an Jiaotong university.
 
 I have completed several wonderful research internships at CERN, Westlake University, and Lovart.AI, and I have met many open and outstanding researchers during my experience. I'm currently interning in the Video Generation Group at WeChat Vision @ Tencent, where I work with Dr. [Binxin Yang](https://binxinyang.github.io/) and Dr. [Chen Li](https://scholar.google.com/citations?user=WDJL3gYAAAAJ&hl=zh-TW) on video editing foundation training and world models.
 
