@@ -1,38 +1,15 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"></noscript>
+<!-- Fonts are self-hosted (assets/fonts) so the page does not depend on Google Fonts. -->
+<link rel="preload" href="assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="preload" href="{{ "/assets/fonts/fa-solid-900.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ "/assets/fonts/fa-brands-400.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+<!-- The portrait drops into the hero half a second after load, so fetch it early. -->
+<link rel="preload" href="{{ site.author.avatar }}" as="image">
 
-<link rel="apple-touch-icon" sizes="180x180" href="{{ "/images/apple-touch-icon.png" | relative_url }}">
-<link rel="shortcut icon" href="{{ "/images/favicon.ico" | relative_url }}">
-<link rel="icon" type="image/png" sizes="32x32" href="{{ "/images/favicon-32x32.png" | relative_url }}">
-<link rel="icon" type="image/png" sizes="16x16" href="{{ "/images/favicon-16x16.png" | relative_url }}">
-<link rel="manifest" href="{{ "/images/site.webmanifest" | relative_url }}">
-<meta name="theme-color" content="#f3f5f8">
-
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({
-    TeX: { equationNumbers: { autoNumber: "all" } },
-    tex2jax: {
-      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
-      processEscapes: true
-    }
-  });
-</script>
-<script>
-  // Load MathJax after page is interactive to avoid blocking initial render
-  function _loadMathJax() {
-    var s = document.createElement('script');
-    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML';
-    s.async = true;
-    document.head.appendChild(s);
-  }
-  if (document.readyState === 'complete') {
-    _loadMathJax();
-  } else {
-    window.addEventListener('load', _loadMathJax);
-  }
-</script>
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="shortcut icon" href="images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+<link rel="manifest" href="images/site.webmanifest">
+<meta name="theme-color" content="#1230d2">

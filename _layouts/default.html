@@ -1,34 +1,25 @@
----
-layout: compress
----
-
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
-    <style>.PaperTitle{font-size:1.2em}</style>
   </head>
 
-  <body>
+  <body id="top">
+    <a class="skip-link" href="#about">Skip to content</a>
 
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    {% include nav.html %}
 
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
-      </article>
-    </div>
+    <main id="main">
+      {% include hero.html %}
+      {{ content }}
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Image preview">
+      <img class="lightbox__img" alt="">
+      <button class="lightbox__close" type="button" aria-label="Close preview"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </dialog>
 
     {% include scripts.html %}
-
   </body>
 </html>

@@ -1,0 +1,26 @@
+{% comment %}
+  Decoration layer of a pool. Pass bubbles=true for rising bubbles:
+  {% include pool-fx.html bubbles=true %}
+{% endcomment %}
+<div class="pool__fx" aria-hidden="true">
+  <div class="pool__water">
+    <div class="pool__caustics pool__caustics--far"></div>
+    <div class="pool__caustics"></div>
+  </div>
+  {% if include.bubbles %}
+  <div class="bubbles">
+    <i class="bubble" style="--x: 9%;  --s: 14px; --t: 23s; --dl: -3s;  --o: 0.4; --rise: 620px"></i>
+    <i class="bubble" style="--x: 27%; --s: 30px; --t: 17s; --dl: -11s; --o: 0.6; --rise: 700px"></i>
+    <i class="bubble" style="--x: 48%; --s: 10px; --t: 27s; --dl: -7s;  --o: 0.35; --rise: 560px"></i>
+    <i class="bubble" style="--x: 66%; --s: 22px; --t: 20s; --dl: -15s; --o: 0.5; --rise: 660px"></i>
+    <i class="bubble" style="--x: 83%; --s: 40px; --t: 15s; --dl: -5s;  --o: 0.6; --rise: 740px"></i>
+    <i class="bubble" style="--x: 94%; --s: 12px; --t: 25s; --dl: -19s; --o: 0.4; --rise: 600px"></i>
+  </div>
+  {% endif %}
+  <i class="pool__edge pool__edge--top"></i>
+  <i class="pool__edge pool__edge--bottom"></i>
+  <i class="shard shard--a"></i>
+  <i class="shard shard--b"></i>
+  <i class="shard shard--c"></i>
+  <i class="shard shard--d"></i>
+</div>

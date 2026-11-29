@@ -9,10 +9,17 @@ google_site_verification : "yy_3iiS_X6pJdegdwitJMrH0LRLHXwpjrV9RKLXxKjg"
 bing_site_verification   :
 baidu_site_verification  :
 
-# Site Author
+# Hero epigraph — two short lines set at the top-left of the first screen.
+# Hidden for now; uncomment the three lines below to bring it back.
+# epigraph:
+#   - "风起青萍之末"
+#   - "浪成微澜之间"
+
+# Site Author — feeds the hero (_includes/hero.html)
 author:
-  name          : "Jiazhe Wei <br /> (魏佳哲)"
-  avatar        : "images/profile.jpg"
+  name          : "Jiazhe Wei"
+  name_zh       : "魏佳哲"
+  avatar        : "images/portrait.webp"   # shown in the hero, cut to a shard shape by CSS
   email         : "jzw6545@gmail.com"
   googlescholar : "https://scholar.google.com/citations?user=UgKRQJwAAAAJ&hl=en&oi=ao"
   github        : "JiazheWei"
@@ -67,7 +74,7 @@ incremental: false
 kramdown:
   input: GFM
   hard_wrap: false
-  auto_ids: true
+  auto_ids: false
   footnote_nr: 1
   entity_output: as_char
   toc_levels: 1..6
@@ -82,12 +89,6 @@ defaults:
     values:
       layout: default
       author_profile: true
-
-
-# Sass/SCSS
-sass:
-  sass_dir: _sass
-  style: compressed
 
 
 # Outputting

@@ -1,22 +1,22 @@
-# main links
+# Top navigation. Each url must match the id of a <section> in _pages/includes/*.md.
 main:
   - title: "About Me"
-    url: "#-about-me"
+    url: "#about"
 
   - title: "News"
-    url: "#-news"
+    url: "#news"
 
   - title: "Publications"
-    url: "#-publications"
+    url: "#publications"
 
   - title: "Experience"
-    url: "#-research--intern-experience"
+    url: "#experience"
 
   - title: "Honors and Awards"
-    url: "#-honors-and-awards"
+    url: "#honors"
 
   - title: "Education"
-    url: "#-education"
+    url: "#education"
 
   - title: "Talks & Service"
-    url: "#-talks--reports"
+    url: "#talks"
