@@ -15,6 +15,8 @@
   data-core="true"  -> also listed under "Key Contributor".
   Badge classes: badge--oral, badge--poster, badge--report. The badge is a direct child of the
   article (not inside the figure link), because it sticks out past the card's edge.
+  Venue tag: <p class="paper__venue"><b>VENUE</b><span>YEAR</span></p>; add paper__venue--preprint
+  for arXiv / technical reports (ink instead of blue).
 -->
 <div class="papers">
 
@@ -25,7 +27,7 @@
   </a>
   <div class="paper__body">
     <h3 class="paper__title"><a href="https://vibegame.tettet.org/technical_report.pdf">VibeGame: Prompt-to-Game Development with AI-Native Engine and Self-Evolving Adversarial Agent Team</a></h3>
-    <p class="paper__venue">Technical Report, 2026</p>
+    <p class="paper__venue paper__venue--preprint"><b>Technical Report</b><span>2026</span></p>
     <p class="paper__authors">Wenbo Hu*, Ken Li*, <strong class="me">Jiazhe Wei*</strong>, Yukang Cao, Weiyi Hong, Jiayi Dai, Chenjun Bai, Jiajun Liang, Yucheng Liao, Ruichuan An, Zeyu Lou, Haofan Wang, Yueming Lyu, Ziwei Liu, Chenyang Si†</p>
     <div class="paper__links" role="group" aria-label="VibeGame resources">
       <a class="chip" href="https://vibegame.tettet.org/technical_report.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a>
@@ -45,7 +47,7 @@
   </a>
   <div class="paper__body">
     <h3 class="paper__title"><a href="https://arxiv.org/pdf/2608.02602">AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling</a></h3>
-    <p class="paper__venue">arXiv, 2026</p>
+    <p class="paper__venue paper__venue--preprint"><b>arXiv</b><span>2026</span></p>
     <p class="paper__authors">Jiajun Liang*, Yucheng Liao*, Yukang Cao*, <strong class="me">Jiazhe Wei</strong>, Ken Li, Wende Tan, Jiankun Zhang, ZY Cui, Jingkang Yang, Liucheng Guo, Shiqi Yang, B. Yang, Caifeng Shan, Ziwei Liu, Chenyang Si†</p>
     <div class="paper__links" role="group" aria-label="AURORA-LM resources">
       <a class="chip" href="https://arxiv.org/pdf/2608.02602"><span class="chip__arxiv" aria-hidden="true">arXiv</span><span>PDF</span></a>
@@ -65,7 +67,7 @@
   </a>
   <div class="paper__body">
     <h3 class="paper__title"><a href="https://arxiv.org/pdf/2512.04082">PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design</a></h3>
-    <p class="paper__venue">ECCV, 2026</p>
+    <p class="paper__venue"><b>ECCV</b><span>2026</span></p>
     <p class="paper__authors"><strong class="me">Jiazhe Wei*</strong>, Ken Li*, Tianyu Lao, Haofan Wang, Liang Wang, Caifeng Shan, Chenyang Si</p>
     <div class="paper__links" role="group" aria-label="PosterCopilot resources">
       <a class="chip" href="https://arxiv.org/pdf/2512.04082"><span class="chip__arxiv" aria-hidden="true">arXiv</span><span>PDF</span></a>
@@ -85,7 +87,7 @@
   </a>
   <div class="paper__body">
     <h3 class="paper__title"><a href="https://link.springer.com/article/10.1007/s10994-025-06849-3">ALM-PU: Positive and Unlabeled learning with constrained optimization</a></h3>
-    <p class="paper__venue">ECML-PKDD, 2025</p>
+    <p class="paper__venue"><b>ECML-PKDD</b><span>2025</span></p>
     <p class="paper__authors"><strong class="me">Jiazhe Wei*</strong>, Yuefei Wu*, Ken Li, Bo Dong, Bin Shi†</p>
     <div class="paper__links" role="group" aria-label="ALM-PU resources">
       <a class="chip" href="https://link.springer.com/article/10.1007/s10994-025-06849-3"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a>
@@ -101,7 +103,7 @@
   </a>
   <div class="paper__body">
     <h3 class="paper__title"><a href="https://openreview.net/pdf?id=yexIJEru0l">NI-GDBA: Non-Intrusive Distributed Backdoor Attack Based on Adaptive Perturbation on Federated Graph Learning</a></h3>
-    <p class="paper__venue">WWW, 2025</p>
+    <p class="paper__venue"><b>WWW</b><span>2025</span></p>
     <p class="paper__authors">Ken Li, Bin Shi, <strong class="me">Jiazhe Wei</strong>, Bo Dong</p>
     <div class="paper__links" role="group" aria-label="NI-GDBA resources">
       <a class="chip" href="https://openreview.net/pdf?id=yexIJEru0l"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a>

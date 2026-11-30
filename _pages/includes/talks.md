@@ -25,6 +25,6 @@
 
 <footer class="footer band band--pool">
 {% include pool-fx.html %}
-  <p><i>Latest updated in Dec. 2025</i></p>
+  <p><i>Latest updated in Dec. 2026</i></p>
   <p>© Jiazhe Wei</p>
 </footer>
