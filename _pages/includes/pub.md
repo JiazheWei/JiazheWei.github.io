@@ -17,6 +17,8 @@
   article (not inside the figure link), because it sticks out past the card's edge.
   Venue tag: <p class="paper__venue"><b>VENUE</b><span>YEAR</span></p>; add paper__venue--preprint
   for arXiv / technical reports (ink instead of blue).
+  Optional press row, after the paper__links block (see PosterCopilot):
+  <p class="paper__press"><span class="plate">Press</span><a href="...">Outlet</a><a href="...">Outlet</a></p>
 -->
 <div class="papers">
 
@@ -76,7 +78,14 @@
         <i class="fab fa-github" aria-hidden="true"></i><span>Code</span>
         <span class="chip__stars" data-github-star-display role="img" hidden><i class="fas fa-star" aria-hidden="true"></i><span data-github-star-count></span></span>
       </a>
+      <a class="chip" href="https://huggingface.co/void-2024/PosterCopilot"><i class="fas fa-cube" aria-hidden="true"></i><span>Weights</span></a>
     </div>
+    <p class="paper__press">
+      <span class="plate">Press</span>
+      <a href="https://mp.weixin.qq.com/s/VUmowkcC1LGCvNX6xZYo1A" lang="zh-Hans">机器之心</a>
+      <a href="https://www.51cto.com/article/831695.html">51CTO</a>
+      <a href="https://finance.sina.com.cn/tech/roll/2025-12-10/doc-inhaicsy1754405.shtml" lang="zh-Hans">新浪科技</a>
+    </p>
   </div>
 </article>
 

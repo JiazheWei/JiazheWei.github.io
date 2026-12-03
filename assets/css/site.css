@@ -89,6 +89,7 @@
 .fa-microphone-alt::before { content: "\f3c9"; }
 .fa-thumbtack::before      { content: "\f08d"; }
 .fa-file-alt::before       { content: "\f15c"; }
+.fa-cube::before           { content: "\f1b2"; }
 .fa-check::before          { content: "\f00c"; }
 .fa-github::before         { content: "\f09b"; }
 .fa-weixin::before         { content: "\f1d7"; }
@@ -1468,6 +1469,37 @@ button.chip { background: transparent; cursor: pointer; }
   background: linear-gradient(transparent 62%, rgba(63, 227, 255, 0.75) 62%);
 }
 .paper__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+/* Press coverage: a quiet row under the resource chips, split off by a hairline. A slanted "Press"
+   plate, then the outlets as plain text links with slanted ticks between them. Deliberately a step
+   below the chips: these point at what others wrote, the chips at the work itself. */
+.paper__press {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 0;
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(15, 37, 64, 0.14);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.paper__press .plate { margin-right: 14px; padding: 4px 17px 4px 11px; font-size: 0.78rem; }
+/* The tick trails its link, so a wrapped line never starts with one. */
+.paper__press a:not(:last-child) { margin-right: 13px; }
+.paper__press a:not(:last-child)::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 0.95em;
+  margin-left: 13px;
+  background: var(--ultra);
+  opacity: 0.55;
+  transform: skewX(var(--skew));
+  vertical-align: -0.12em;
+}
+.paper .paper__press a:hover { color: var(--ultra); }
+
 .papers__note { margin: 30px 0 0; font-size: 0.98rem; }
 
 /* The selected state. :focus-within gives keyboard users the same thing. */
